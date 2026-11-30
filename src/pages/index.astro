@@ -123,13 +123,26 @@ const featured = site.games.find((g) => g.featured) ?? site.games[0];
               >
                 <div class="app-teaser-media">
                   <p class="teaser-badge app-badge">{app.teaserLabel ?? "App"}</p>
-                  <div class="phone-row" role="list" aria-label={`${app.title} screenshots`}>
-                    {(app.screenshots ?? []).slice(0, 4).map((shot) => (
-                      <figure class="phone-shot" role="listitem">
-                        <img src={shot.src} alt={shot.alt} width="280" height="560" />
-                      </figure>
-                    ))}
-                  </div>
+                  {app.previewVideo ? (
+                    <video
+                      class="app-preview-video"
+                      src={app.previewVideo}
+                      controls
+                      playsinline
+                      preload="metadata"
+                      poster={app.image}
+                    >
+                      Your browser does not support the video tag.
+                    </video>
+                  ) : (
+                    <div class="phone-row" role="list" aria-label={`${app.title} screenshots`}>
+                      {(app.screenshots ?? []).slice(0, 4).map((shot) => (
+                        <figure class="phone-shot" role="listitem">
+                          <img src={shot.src} alt={shot.alt} width="280" height="560" />
+                        </figure>
+                      ))}
+                    </div>
+                  )}
                 </div>
                 <div class="app-teaser-copy">
                   {app.icon && (
@@ -917,6 +930,16 @@ const featured = site.games.find((g) => g.featured) ?? site.games[0];
     border-color: rgba(167, 139, 250, 0.55) !important;
     background: rgba(11, 18, 32, 0.85) !important;
     color: #a78bfa !important;
+  }
+
+  .app-preview-video {
+    display: block;
+    width: 100%;
+    border-radius: 1rem;
+    border: 1px solid rgba(167, 139, 250, 0.28);
+    background: #0b1220;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
   }
 
   .phone-row {

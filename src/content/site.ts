@@ -8,7 +8,7 @@ export const site = {
     "Portfolio of Phillip van der Merwe — games like Echoes of the Terminal and apps like StudyQuest.",
   tagline: "Games and apps that stay with you.",
   location: "South Africa",
-  email: "philvdm@gmail.com",
+  email: "philvdm00@gmail.com",
   about: {
     headline: "About Me",
     profileImage: "/images/profile.jpg",
@@ -77,6 +77,7 @@ export const site = {
       tags: ["Mobile", "Productivity", "Students"],
       image: "/images/studyquest/login.png",
       icon: "/images/studyquest/icon.png",
+      previewVideo: "/images/studyquest/preview.mp4",
       featured: true,
       teaserLabel: "App preview",
       palette: {

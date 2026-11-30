@@ -42,6 +42,22 @@ import { site } from "../content/site";
                 </div>
               </div>
 
+              {app.previewVideo && (
+                <div class="preview">
+                  <p class="preview-label">{app.teaserLabel ?? "App preview"}</p>
+                  <video
+                    class="preview-video"
+                    src={app.previewVideo}
+                    controls
+                    playsinline
+                    preload="metadata"
+                    poster={app.image}
+                  >
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              )}
+
               <div class="shots" role="list" aria-label={`${app.title} screenshots`}>
                 {app.screenshots.map((shot) => (
                   <figure class="shot" role="listitem">
@@ -225,6 +241,29 @@ import { site } from "../content/site";
     color: #e9ddff;
     font-size: 0.78rem;
     font-weight: 700;
+  }
+
+  .preview {
+    margin-bottom: 1.5rem;
+  }
+
+  .preview-label {
+    margin: 0 0 0.65rem;
+    color: #a78bfa;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .preview-video {
+    display: block;
+    width: 100%;
+    border-radius: 1.15rem;
+    border: 1px solid rgba(167, 139, 250, 0.28);
+    background: #0b1220;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
   }
 
   .shots {
