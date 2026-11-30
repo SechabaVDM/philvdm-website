@@ -21,8 +21,8 @@ export const site = {
     ],
     facts: [
       { label: "Based in", value: "South Africa" },
-      { label: "Focus", value: "Games · Apps" },
-      { label: "Tools", value: "Unity · C# · Mobile" },
+      { label: "Focus", value: "Games · Apps · Website development · UI Designer" },
+      { label: "Tools", value: "Unity · C# · Figma · Premiere Pro · DaVinci Resolve · Canva · Android Studio · Unreal Engine" },
     ],
   },
   games: [
