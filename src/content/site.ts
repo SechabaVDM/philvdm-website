@@ -73,7 +73,7 @@ export const site = {
       status: "In development",
       year: "2026",
       blurb:
-        "A student productivity app that turns schoolwork into quests. Log in with your student email, add assignments from your school schedule, track progress, and stay motivated with XP, daily missions, a study timer, and achievements.",
+        "A student productivity app that turns schoolwork into quests. Log in with your student email, add assignments from your school schedule, track progress, and stay motivated with XP, daily missions, a study timer, and achievements. Redeem points for discounts at selected brands like Bash, Nando's, McDonald's, and more.",
       tags: ["Mobile", "Productivity", "Students"],
       image: "/images/studyquest/login.png",
       icon: "/images/studyquest/icon.png",
@@ -94,6 +94,7 @@ export const site = {
         "Makes studying feel more like progress in a game",
         "Supports focus with a study timer and daily missions",
         "Shows growth through levels, XP, and badges",
+        "Lets you redeem XP for discounts at brands like Bash, Nando's, and McDonald's",
       ],
       howToStart: [
         "Log in or sign up with your student email",
